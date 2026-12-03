@@ -42,7 +42,19 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Conexion.cs" />
+    <Compile Include="Dat_Componente.cs" />
+    <Compile Include="Dat_Equipo.cs" />
+    <Compile Include="Dat_Incidencia.cs" />
+    <Compile Include="Dat_NivelGravedad.cs" />
+    <Compile Include="Dat_TipoIncidencia.cs" />
+    <Compile Include="Dat_Umbral.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\CapaEntidad\CapaEntidad.csproj">
+      <Project>{86d3aeda-5c77-4e5f-b120-ee9cfa4e1fd9}</Project>
+      <Name>CapaEntidad</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
