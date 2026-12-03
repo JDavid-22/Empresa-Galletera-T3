@@ -18,11 +18,11 @@ namespace CapaDatos.CierreOT
                 Tecnico = (bool)r["Tecnico"], Jefe = (bool)r["Jefe"] };
         }
 
-        public List<entOrdenTrabajo> Bandeja(string area)
+        public List<entOrdenTrabajoCierre> Bandeja(string area)
         {
-            var lista = new List<entOrdenTrabajo>();
+            var lista = new List<entOrdenTrabajoCierre>();
             foreach (DataRow r in ConsultasCierre.Instancia.Consultar("cotBandeja", Texto("@Area", area, 10)).Rows)
-                lista.Add(new entOrdenTrabajo { Origen = (int)r["Origen"], LocalID = (int)r["LocalID"],
+                lista.Add(new entOrdenTrabajoCierre { Origen = (int)r["Origen"], LocalID = (int)r["LocalID"],
                     Revision = (int)r["Revision"], Codigo = (string)r["OT"], Equipo = (string)r["Equipo"], Estado = (string)r["Estado"] });
             return lista;
         }

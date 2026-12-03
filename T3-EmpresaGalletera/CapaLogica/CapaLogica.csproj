@@ -48,7 +48,8 @@
     <Compile Include="logTecnico.cs" />
     <Compile Include="logTipoOrdenTrabajo.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
-    <Compile Include="CierreOT\*.cs" />
+    <Compile Include="logCierreOT.cs" />
+    <Compile Include="logOrdenSalida.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\CapaDatos\CapaDatos.csproj">

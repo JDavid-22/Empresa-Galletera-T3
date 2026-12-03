@@ -15,7 +15,7 @@ namespace T3_EmpresaGalletera.CierreOT
         private readonly TableLayoutPanel panel = new TableLayoutPanel { Dock = DockStyle.Fill, ColumnCount = 1 };
         private readonly ComboBox ordenes = Selector(410);
         protected readonly Label aviso = new Label { AutoSize = true, Padding = new Padding(2, 4, 2, 4) };
-        protected entOrdenTrabajo OT => ordenes.SelectedItem as entOrdenTrabajo;
+        protected entOrdenTrabajoCierre OT => ordenes.SelectedItem as entOrdenTrabajoCierre;
         protected bool cargando;
 
         protected Bandeja(string area)

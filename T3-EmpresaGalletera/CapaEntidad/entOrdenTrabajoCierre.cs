@@ -1,6 +1,6 @@
 ﻿namespace CapaEntidad.CierreOT
 {
-    public class entOrdenTrabajo
+    public class entOrdenTrabajoCierre
     {
         public int Origen { get; set; }
         public int LocalID { get; set; }

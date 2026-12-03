@@ -13,7 +13,7 @@ namespace CapaLogica.CierreOT
         private logOrdenSalida() { }
         public DataTable Pedidos(int origen) => datOrdenSalida.Instancia.Pedidos(origen);
         public DataTable Preparacion(int origen, int? pedido) => datOrdenSalida.Instancia.Preparacion(origen, pedido);
-        public int Despachar(entOrdenTrabajo ot, int? pedido, List<entCantidad> lineas, string nota)
+        public int Despachar(entOrdenTrabajoCierre ot, int? pedido, List<entCantidad> lineas, string nota)
         {
             if (ot == null || lineas.Count == 0 || lineas.Any(x => x.Cantidad <= 0))
                 throw new ArgumentException("Seleccione la OT y componentes con cantidades positivas.");

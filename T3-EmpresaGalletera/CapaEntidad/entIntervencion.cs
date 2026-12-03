@@ -3,7 +3,7 @@ namespace CapaEntidad.CierreOT
 {
     public class entIntervencion
     {
-        public entOrdenTrabajo OT { get; set; }
+        public entOrdenTrabajoCierre OT { get; set; }
         public string Accion { get; set; }
         public string Nota { get; set; }
         public decimal? Horas { get; set; }

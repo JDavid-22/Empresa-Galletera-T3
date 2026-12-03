@@ -11,7 +11,7 @@ namespace CapaLogica.CierreOT
         public static logCierreOT Instancia { get; } = new logCierreOT();
         private logCierreOT() { }
         public entSesion Sesion() => datCierreOT.Instancia.Sesion();
-        public List<entOrdenTrabajo> Bandeja(string area) => datCierreOT.Instancia.Bandeja(area);
+        public List<entOrdenTrabajoCierre> Bandeja(string area) => datCierreOT.Instancia.Bandeja(area);
         public DataTable Detalle(int ot) => datCierreOT.Instancia.Detalle(ot);
         public DataTable Informe(int ot) => datCierreOT.Instancia.Informe(ot);
         public DataTable Historial(int ot) => datCierreOT.Instancia.Historial(ot);

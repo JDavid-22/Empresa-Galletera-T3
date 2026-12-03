@@ -13,7 +13,7 @@ namespace CapaDatos.CierreOT
         public DataTable Pedidos(int origen) => ConsultasCierre.Instancia.Consultar("cotPedidos", Entero("@Origen", origen));
         public DataTable Preparacion(int origen, int? pedido) => ConsultasCierre.Instancia.Consultar("cotPreparacion",
             Entero("@Origen", origen), Entero("@Pedido", pedido));
-        public int Registrar(entOrdenTrabajo ot, int? pedido, List<entCantidad> lineas, string nota)
+        public int Registrar(entOrdenTrabajoCierre ot, int? pedido, List<entCantidad> lineas, string nota)
         {
             var fila = ConsultasCierre.Instancia.Consultar("cotDespachar", Entero("@Origen", ot.Origen),
                 Entero("@Revision", ot.Revision), Entero("@Pedido", pedido), Detalle(lineas), Texto("@Nota", nota, 200)).Rows[0];
