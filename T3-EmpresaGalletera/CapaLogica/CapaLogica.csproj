@@ -45,7 +45,10 @@
     <Compile Include="logOrdenPedido.cs" />
     <Compile Include="logOrdenTrabajoPedido.cs" />
     <Compile Include="logSolicitudReprogramacion.cs" />
+    <Compile Include="LogAnalisisFallas.cs" />
     <Compile Include="logEquipo.cs" />
+    <Compile Include="LogEquipos.cs" />
+    <Compile Include="LogIncidencias.cs" />
     <Compile Include="logOperacion.cs" />
     <Compile Include="logOrdenTrabajo.cs" />
     <Compile Include="logPlanMantenimiento.cs" />

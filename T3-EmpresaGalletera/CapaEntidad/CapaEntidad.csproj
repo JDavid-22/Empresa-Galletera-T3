@@ -45,9 +45,12 @@
     <Compile Include="entDetallePedido.cs" />
     <Compile Include="entOrdenPedido.cs" />
     <Compile Include="entOrdenTrabajoPedido.cs" />
+    <Compile Include="EntAnalisisFallas.cs" />
     <Compile Include="entDetalleOrdenTrabajo.cs" />
     <Compile Include="entDetallePlanMantenimiento.cs" />
     <Compile Include="entEquipo.cs" />
+    <Compile Include="EntEquipos.cs" />
+    <Compile Include="EntIncidencias.cs" />
     <Compile Include="entOperacion.cs" />
     <Compile Include="entOrdenTrabajo.cs" />
     <Compile Include="entOrdenTrabajoCorrectiva.cs" />

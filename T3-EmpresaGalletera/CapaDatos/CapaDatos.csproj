@@ -149,7 +149,10 @@
     <Compile Include="datOrdenTrabajoPedido.cs" />
     <Compile Include="datSolicitudReprogramacion.cs" />
     <Compile Include="Conexion.cs" />
+    <Compile Include="DatAnalisisFallas.cs" />
     <Compile Include="datEquipo.cs" />
+    <Compile Include="DatEquipos.cs" />
+    <Compile Include="DatIncidencias.cs" />
     <Compile Include="datOperacion.cs" />
     <Compile Include="datOrdenTrabajo.cs" />
     <Compile Include="datPlanMantenimiento.cs" />
