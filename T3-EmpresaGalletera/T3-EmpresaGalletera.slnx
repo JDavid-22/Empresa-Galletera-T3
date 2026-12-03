@@ -5,9 +5,5 @@
   <Project Path="CapaDatos/CapaDatos.csproj" Id="dc8f08d1-95f2-46f9-ac6e-36bf2372fa60" />
   <Project Path="CapaEntidad/CapaEntidad.csproj" Id="86d3aeda-5c77-4e5f-b120-ee9cfa4e1fd9" />
   <Project Path="CapaLogica/CapaLogica.csproj" Id="d03ba28a-5e42-4f43-b7d2-52ba2a9f4b54" />
-  <Project Path="SistemaOrdenPedidoOp/SistemaOrdenPedido.csproj" Id="b306b7e8-5412-41c4-948c-9994f38bd0f2" />
   <Project Path="T3-EmpresaGalletera/SistemaMantenimiento.csproj" />
-  <Project Path="CapaEntidadOp/CapaEntidadOp.csproj" Id="6c6333f3-ed60-46e1-9c6b-6c65b4a8be96" />
-  <Project Path="CapaDatosOp/CapaDatosOp.csproj" Id="87b414dc-8ce5-45ce-a311-449e895d55af" />
-  <Project Path="CapaLogicaOp/CapaLogicaOp.csproj" Id="e64f16d2-a3c0-41e3-bc53-bb55ecc3f897" />
 </Solution>
