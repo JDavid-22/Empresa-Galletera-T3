@@ -17,6 +17,18 @@ namespace CapaDatos
         }
 
 
+        public SqlConnection ConectarModulo(string catalogo)
+        {
+            string configurada = Environment.GetEnvironmentVariable(catalogo.ToUpperInvariant() + "_CONEXION");
+            if (!string.IsNullOrWhiteSpace(configurada)) return new SqlConnection(configurada);
+            var cadena = new SqlConnectionStringBuilder
+            {
+                DataSource = ".", InitialCatalog = catalogo, IntegratedSecurity = true,
+                ApplicationName = "SistemaMantenimiento"
+            };
+            return new SqlConnection(cadena.ConnectionString);
+        }
+
         public SqlConnection Conectar()
         {
             SqlConnection cn = new SqlConnection();

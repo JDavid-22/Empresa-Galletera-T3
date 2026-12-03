@@ -144,6 +144,7 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="OrdenPedido\*.cs" />
     <Compile Include="Conexion.cs" />
     <Compile Include="datEquipo.cs" />
     <Compile Include="datOperacion.cs" />
