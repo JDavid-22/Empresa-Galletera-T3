@@ -41,7 +41,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="OrdenPedido\*.cs" />
+    <Compile Include="logComponente.cs" />
+    <Compile Include="logOrdenPedido.cs" />
+    <Compile Include="logOrdenTrabajoPedido.cs" />
+    <Compile Include="logSolicitudReprogramacion.cs" />
     <Compile Include="logEquipo.cs" />
     <Compile Include="logOperacion.cs" />
     <Compile Include="logOrdenTrabajo.cs" />

@@ -6,21 +6,21 @@ using CapaEntidad.OrdenPedido;
 
 namespace CapaDatos.OrdenPedido
 {
-    public sealed class datOrdenTrabajo
+    public sealed class datOrdenTrabajoPedido
     {
         #region Singleton
-        private static readonly datOrdenTrabajo _instancia = new datOrdenTrabajo();
-        public static datOrdenTrabajo Instancia
+        private static readonly datOrdenTrabajoPedido _instancia = new datOrdenTrabajoPedido();
+        public static datOrdenTrabajoPedido Instancia
         {
             get { return _instancia; }
         }
-        private datOrdenTrabajo() { }
+        private datOrdenTrabajoPedido() { }
         #endregion
 
         #region Metodos
-        public List<entOrdenTrabajo> ListarOrdenes()
+        public List<entOrdenTrabajoPedido> ListarOrdenes()
         {
-            List<entOrdenTrabajo> lista = new List<entOrdenTrabajo>();
+            List<entOrdenTrabajoPedido> lista = new List<entOrdenTrabajoPedido>();
             using (SqlConnection cn = Conexion.Instancia.ConectarModulo("OrdenPedido"))
             using (SqlCommand cmd = new SqlCommand("dbo.opListarOTAsignadas", cn))
             {
@@ -30,7 +30,7 @@ namespace CapaDatos.OrdenPedido
                 {
                     while (dr.Read())
                     {
-                        entOrdenTrabajo ot = new entOrdenTrabajo();
+                        entOrdenTrabajoPedido ot = new entOrdenTrabajoPedido();
                         ot.Id = Convert.ToInt32(dr["OrdentrabajoID"]);
                         ot.Codigo = dr["Codigo"].ToString();
                         ot.Equipo = dr["Equipo"].ToString();

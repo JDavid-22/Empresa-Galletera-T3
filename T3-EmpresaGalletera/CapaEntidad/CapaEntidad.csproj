@@ -41,7 +41,10 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
-    <Compile Include="OrdenPedido\*.cs" />
+    <Compile Include="entComponente.cs" />
+    <Compile Include="entDetallePedido.cs" />
+    <Compile Include="entOrdenPedido.cs" />
+    <Compile Include="entOrdenTrabajoPedido.cs" />
     <Compile Include="entDetalleOrdenTrabajo.cs" />
     <Compile Include="entDetallePlanMantenimiento.cs" />
     <Compile Include="entEquipo.cs" />

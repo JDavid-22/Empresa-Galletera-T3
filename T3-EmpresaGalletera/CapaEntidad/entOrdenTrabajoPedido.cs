@@ -3,7 +3,7 @@ using System.ComponentModel;
 
 namespace CapaEntidad.OrdenPedido
 {
-    public class entOrdenTrabajo
+    public class entOrdenTrabajoPedido
     {
         [Browsable(false)] public int Id { get; set; }
         [DisplayName("Orden de trabajo")] public string Codigo { get; set; }

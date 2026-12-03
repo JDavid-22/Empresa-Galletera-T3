@@ -45,7 +45,7 @@ namespace T3_EmpresaGalletera.OrdenPedido
 
         private void CargarOrdenes()
         {
-            var ordenes = logOrdenTrabajo.Instancia.ListarOrdenes();
+            var ordenes = logOrdenTrabajoPedido.Instancia.ListarOrdenes();
             dgvOrdenes.DataSource = ordenes;
             btnProgramar.Enabled = btnSinComponentes.Enabled = ordenes.Count > 0;
             lblOT.Text = ordenes.Count == 0 ? "No hay órdenes de trabajo asignadas." :
@@ -59,9 +59,9 @@ namespace T3_EmpresaGalletera.OrdenPedido
             lblBandeja.Text = "Solicitudes pendientes de reprogramación: " + avisos.Rows.Count;
         }
 
-        private entOrdenTrabajo OrdenSeleccionada()
+        private entOrdenTrabajoPedido OrdenSeleccionada()
         {
-            var ot = dgvOrdenes.CurrentRow?.DataBoundItem as entOrdenTrabajo;
+            var ot = dgvOrdenes.CurrentRow?.DataBoundItem as entOrdenTrabajoPedido;
             if (ot == null) throw new InvalidOperationException("Seleccione una orden de trabajo.");
             return ot;
         }
