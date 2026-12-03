@@ -20,7 +20,7 @@ namespace CapaDatos
         public SqlConnection Conectar()
         {
             SqlConnection cn = new SqlConnection();
-            cn.ConnectionString = "Data Source=localhost; Initial Catalog = Incidencias; Integrated Security=true";
+            cn.ConnectionString = "Data Source=.\\SQLEXPRESS; Initial Catalog = BDMantenimiento; Integrated Security=true";
 
             return cn;
         }
