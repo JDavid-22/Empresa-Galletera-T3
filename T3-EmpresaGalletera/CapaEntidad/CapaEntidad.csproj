@@ -41,6 +41,13 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="entAnalisisFalla2.cs" />
+    <Compile Include="entComponente2.cs" />
+    <Compile Include="entDetalleOrdenTrabajo.cs" />
+    <Compile Include="entDetallePlanMantenimiento.cs" />
+    <Compile Include="entEquipo.cs" />
+    <Compile Include="entEquipo2.cs" />
+    <Compile Include="entObservacionAjuste2.cs" />
     <Compile Include="entComponente.cs" />
     <Compile Include="entDetallePedido.cs" />
     <Compile Include="entOrdenPedido.cs" />
@@ -55,7 +62,10 @@
     <Compile Include="entOrdenTrabajo.cs" />
     <Compile Include="entOrdenTrabajoCorrectiva.cs" />
     <Compile Include="entOrdenTrabajoPreventiva.cs" />
+    <Compile Include="entPlanComponente2.cs" />
     <Compile Include="entPlanMantenimiento.cs" />
+    <Compile Include="entPlanMantenimiento2.cs" />
+    <Compile Include="entPlanResumen2.cs" />
     <Compile Include="entTecnico.cs" />
     <Compile Include="entTecnicoOrdenTrabajo.cs" />
     <Compile Include="entTipoOrdenTrabajo.cs" />

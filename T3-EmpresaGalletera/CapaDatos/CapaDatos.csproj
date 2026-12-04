@@ -149,6 +149,10 @@
     <Compile Include="datOrdenTrabajoPedido.cs" />
     <Compile Include="datSolicitudReprogramacion.cs" />
     <Compile Include="Conexion.cs" />
+    <Compile Include="datAnalisisFalla1.cs" />
+    <Compile Include="datComponente1.cs" />
+    <Compile Include="datEquipo.cs" />
+    <Compile Include="datEquipo1.cs" />
     <Compile Include="DatAnalisisFallas.cs" />
     <Compile Include="datEquipo.cs" />
     <Compile Include="DatEquipos.cs" />
@@ -156,6 +160,7 @@
     <Compile Include="datOperacion.cs" />
     <Compile Include="datOrdenTrabajo.cs" />
     <Compile Include="datPlanMantenimiento.cs" />
+    <Compile Include="datPlanMantenimiento1.cs" />
     <Compile Include="datTecnico.cs" />
     <Compile Include="datTipoOrdenTrabajo.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
