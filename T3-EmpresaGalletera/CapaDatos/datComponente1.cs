@@ -35,7 +35,7 @@ namespace CapaDatos
                 SqlDataReader dr = cmd.ExecuteReader();
                 while (dr.Read())
                 {
-                    entComponente c = new entComponente();
+                    entComponente2 c = new entComponente2();
                     c.ComponenteID = Convert.ToInt32(dr["ComponenteID"]);
                     c.Codigo = dr["Codigo"].ToString();
                     c.EquipoID = Convert.ToInt32(dr["EquipoID"]);

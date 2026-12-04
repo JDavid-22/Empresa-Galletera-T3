@@ -12,12 +12,12 @@ using System.Windows.Forms;
 
 namespace T3_EmpresaGalletera
 {
-    public partial class Form1 : Form
+    public partial class frmPlanMantenimiento : Form
     {
         private List<entObservacionAjuste2> observaciones = new List<entObservacionAjuste2>();
         private bool cargando = false;
 
-        public Form1()
+        public frmPlanMantenimiento()
         {
             InitializeComponent();
             cmbAnalisis.SelectedIndexChanged += cmbAnalisis_SelectedIndexChanged;
@@ -27,6 +27,7 @@ namespace T3_EmpresaGalletera
             btnGrabarPlan.Click += btnGrabarPlan_Click;
             btnConsultar.Click += btnConsultar_Click;
         }
+
         private void Form1_Load(object sender, EventArgs e)
         {
             ConfigurarGrid();
@@ -37,23 +38,31 @@ namespace T3_EmpresaGalletera
             }
             ActualizarEstado();
         }
+
         private void ConfigurarGrid()
         {
             dtgAcciones.Columns.Clear();
             DataGridViewComboBoxColumn colComp = new DataGridViewComboBoxColumn();
-            colComp.Name = "colComponente"; colComp.HeaderText = "Componente"; colComp.Width = 160;
+            colComp.Name = "colComponente";
+            colComp.HeaderText = "Componente";
+            colComp.Width = 160;
             dtgAcciones.Columns.Add(colComp);
 
             DataGridViewTextBoxColumn colAccion = new DataGridViewTextBoxColumn();
-            colAccion.Name = "colAccion"; colAccion.HeaderText = "Acción preventiva"; colAccion.Width = 260;
+            colAccion.Name = "colAccion";
+            colAccion.HeaderText = "Acción preventiva";
+            colAccion.Width = 260;
             dtgAcciones.Columns.Add(colAccion);
 
             DataGridViewTextBoxColumn colTiempo = new DataGridViewTextBoxColumn();
-            colTiempo.Name = "colTiempo"; colTiempo.HeaderText = "Tiempo de parada (horas)"; colTiempo.Width = 130;
+            colTiempo.Name = "colTiempo";
+            colTiempo.HeaderText = "Tiempo de parada (horas)";
+            colTiempo.Width = 130;
             dtgAcciones.Columns.Add(colTiempo);
 
             dtgAcciones.DataError += (s, ev) => { ev.ThrowException = false; };
         }
+
         private void CargarCombos()
         {
             cargando = true;
@@ -62,7 +71,7 @@ namespace T3_EmpresaGalletera
             cmbPrioridad.DropDownStyle = ComboBoxStyle.DropDownList;
 
             cmbAnalisis.DataSource = logAnalisisFalla3.Instancia.ListarAnalisisFalla();
-            cmbAnalisis.DisplayMember = "Descripcion";          // la propiedad que ya creaste en entAnalisisFalla
+            cmbAnalisis.DisplayMember = "Descripcion";
             cmbAnalisis.ValueMember = "AnalisisdeFallasID";
 
             cmbEquipo.DataSource = logEquipo.Instancia.ListarEquipo();
@@ -78,11 +87,12 @@ namespace T3_EmpresaGalletera
             dtmFecha.Value = DateTime.Today;
             cargando = false;
         }
+
         private void cmbAnalisis_SelectedIndexChanged(object sender, EventArgs e)
         {
             if (cargando) return;
             entAnalisisFalla2 a = cmbAnalisis.SelectedItem as entAnalisisFalla2;
-            if (a != null) cmbEquipo.SelectedValue = a.EquipoID;   // el análisis ya sabe su equipo
+            if (a != null) cmbEquipo.SelectedValue = a.EquipoID;
             ActualizarEstado();
         }
 
@@ -92,6 +102,7 @@ namespace T3_EmpresaGalletera
             CargarComponentes();
             ActualizarEstado();
         }
+
         // Llena el combo de la columna "Componente" con los del equipo elegido
         private void CargarComponentes()
         {
@@ -99,7 +110,7 @@ namespace T3_EmpresaGalletera
             DataGridViewComboBoxColumn col = (DataGridViewComboBoxColumn)dtgAcciones.Columns["colComponente"];
             col.DataSource = null;
 
-            entEquipo eq = cmbEquipo.SelectedItem as entEquipo;
+            entEquipo2 eq = cmbEquipo.SelectedItem as entEquipo2;
             if (eq == null) return;
             try
             {
@@ -107,13 +118,16 @@ namespace T3_EmpresaGalletera
                 col.ValueMember = "ComponenteID";
                 col.DataSource = logComponente3.Instancia.ListarComponentePorEquipo(eq.EquipoID);
             }
-            catch (Exception ex) { MessageBox.Show("Error al cargar componentes.\n" + ex.Message); }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Error al cargar componentes.\n" + ex.Message);
+            }
         }
 
         // Sin equipo + análisis: se ve la advertencia y se bloquea lo demás
         private void ActualizarEstado()
         {
-            bool listo = (cmbAnalisis.SelectedItem is entAnalisisFalla2) && (cmbEquipo.SelectedItem is entEquipo);
+            bool listo = (cmbAnalisis.SelectedItem is entAnalisisFalla2) && (cmbEquipo.SelectedItem is entEquipo2);
             lblAdvertencia.Visible = !listo;
             dtgAcciones.Enabled = listo;
             txtObservacion.Enabled = listo;
@@ -140,11 +154,11 @@ namespace T3_EmpresaGalletera
             {
                 dtgAcciones.EndEdit();
                 entAnalisisFalla2 a = cmbAnalisis.SelectedItem as entAnalisisFalla2;
-                entEquipo eq = cmbEquipo.SelectedItem as entEquipo;
+                entEquipo2 eq = cmbEquipo.SelectedItem as entEquipo2;
                 if (a == null || eq == null)
                     throw new Exception("Seleccione un equipo y un análisis de falla para continuar.");
 
-                entPlanMantenimiento plan = new entPlanMantenimiento();
+                entPlanMantenimiento2 plan = new entPlanMantenimiento2();
                 plan.AnalisisdeFallasID = a.AnalisisdeFallasID;
                 plan.EquipoID = eq.EquipoID;
                 plan.Prioridad = cmbPrioridad.SelectedItem == null ? "" : cmbPrioridad.SelectedItem.ToString();
@@ -170,7 +184,7 @@ namespace T3_EmpresaGalletera
                 }
                 plan.Observaciones = observaciones;
 
-                int id = logPlanMantenimiento.Instancia.RegistrarPlan(plan);
+                int id = logPlanMantenimiento3.Instancia.RegistrarPlan(plan);
                 MessageBox.Show("Plan N° " + id + " registrado correctamente.", "Confirmación");
                 NuevoPlan();
             }
@@ -178,7 +192,6 @@ namespace T3_EmpresaGalletera
             {
                 MessageBox.Show(ex.Message, "No se pudo grabar el plan");
             }
-
         }
 
         private void btnConsultar_Click(object sender, EventArgs e)
@@ -188,6 +201,7 @@ namespace T3_EmpresaGalletera
                 f.ShowDialog();
             }
         }
+
         private void NuevoPlan()
         {
             cargando = true;

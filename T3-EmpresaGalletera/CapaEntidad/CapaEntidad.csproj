@@ -55,7 +55,6 @@
     <Compile Include="EntAnalisisFallas.cs" />
     <Compile Include="entDetalleOrdenTrabajo.cs" />
     <Compile Include="entDetallePlanMantenimiento.cs" />
-    <Compile Include="entEquipo.cs" />
     <Compile Include="EntEquipos.cs" />
     <Compile Include="EntIncidencias.cs" />
     <Compile Include="entOperacion.cs" />

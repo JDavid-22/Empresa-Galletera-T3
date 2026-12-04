@@ -22,7 +22,7 @@ namespace CapaLogica
         ///listado
         public List<entAnalisisFalla2> ListarAnalisisFalla()
         {
-            return datAnalisisFalla1.Instancia.ListarAnalisisFalla1();
+            return datAnalisisFalla1.Instancia.ListarAnalisisFalla();
         }
         #endregion metodos
     }

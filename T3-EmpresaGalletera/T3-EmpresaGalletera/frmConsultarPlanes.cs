@@ -11,6 +11,11 @@ namespace T3_EmpresaGalletera
     {
         private DataGridView dgvPlanes = new DataGridView();
 
+        private void InitializeComponent()
+        {
+
+        }
+
         public frmConsultarPlanes()
         {
             Text = "Planes de mantenimiento registrados";
