@@ -154,6 +154,12 @@
     <Compile Include="datPlanMantenimiento.cs" />
     <Compile Include="datTecnico.cs" />
     <Compile Include="datTipoOrdenTrabajo.cs" />
+    <Compile Include="Dat_Componente.cs" />
+    <Compile Include="Dat_Equipo.cs" />
+    <Compile Include="Dat_Incidencia.cs" />
+    <Compile Include="Dat_NivelGravedad.cs" />
+    <Compile Include="Dat_TipoIncidencia.cs" />
+    <Compile Include="Dat_Umbral.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>

@@ -50,6 +50,12 @@
     <Compile Include="logPlanMantenimiento.cs" />
     <Compile Include="logTecnico.cs" />
     <Compile Include="logTipoOrdenTrabajo.cs" />
+    <Compile Include="Log_Componente.cs" />
+    <Compile Include="Log_Equipo.cs" />
+    <Compile Include="Log_Incidencia.cs" />
+    <Compile Include="Log_NivelGravedad.cs" />
+    <Compile Include="Log_TipoIncidencia.cs" />
+    <Compile Include="Log_Umbral.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <ItemGroup>
