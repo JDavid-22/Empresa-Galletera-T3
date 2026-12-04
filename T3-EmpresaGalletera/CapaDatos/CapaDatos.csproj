@@ -144,11 +144,19 @@
     <Reference Include="System.Xml" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="datComponente.cs" />
+    <Compile Include="datOrdenPedido.cs" />
+    <Compile Include="datOrdenTrabajoPedido.cs" />
+    <Compile Include="datSolicitudReprogramacion.cs" />
     <Compile Include="Conexion.cs" />
     <Compile Include="datAnalisisFalla1.cs" />
     <Compile Include="datComponente1.cs" />
     <Compile Include="datEquipo.cs" />
     <Compile Include="datEquipo1.cs" />
+    <Compile Include="DatAnalisisFallas.cs" />
+    <Compile Include="datEquipo.cs" />
+    <Compile Include="DatEquipos.cs" />
+    <Compile Include="DatIncidencias.cs" />
     <Compile Include="datOperacion.cs" />
     <Compile Include="datOrdenTrabajo.cs" />
     <Compile Include="datPlanMantenimiento.cs" />
