@@ -69,6 +69,12 @@
     <Compile Include="entTecnico.cs" />
     <Compile Include="entTecnicoOrdenTrabajo.cs" />
     <Compile Include="entTipoOrdenTrabajo.cs" />
+    <Compile Include="Ent_Componente.cs" />
+    <Compile Include="Ent_Equipo.cs" />
+    <Compile Include="Ent_Incidencia.cs" />
+    <Compile Include="Ent_NivelGravedad.cs" />
+    <Compile Include="Ent_TipoIncidencia.cs" />
+    <Compile Include="Ent_Umbral.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
